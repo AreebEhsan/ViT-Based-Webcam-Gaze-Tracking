@@ -1,7 +1,7 @@
-"""Normalize MPIIFaceGaze into 224x224 face crops with (pitch, yaw) labels.
+"""
+In this preprocessing file I will normalize the MPIIFaceGaze data into 224x224 face crops with the pitch and yaw labels.
 
-Method: Zhang, Sugano, Bulling, "Revisiting Data Normalization for
-Appearance-Based Gaze Estimation", ETRA 2018.
+The method is based on the following work by: Zhang, Sugano, Bulling, "Revisiting Data Normalization for Appearance-Based Gaze Estimation", ETRA 2018.
 """
 import argparse
 import csv
@@ -11,9 +11,10 @@ import cv2
 import numpy as np
 from scipy.io import loadmat
 
-FOCAL_N = 960     # virtual camera focal length (pixels)
-DIST_N = 600.0    # virtual camera distance to the face center (mm)
-SIZE = 224        # output crop size (pixels)
+# setting parameters
+FOCAL_N = 960    # virtual camera focal length (pixels)
+DIST_N = 600.0   # virtual camera distance to the face center (mm)
+SIZE = 224       # output crop size (pixels)
 
 CAM_N = np.array([[FOCAL_N, 0, SIZE / 2],
                   [0, FOCAL_N, SIZE / 2],

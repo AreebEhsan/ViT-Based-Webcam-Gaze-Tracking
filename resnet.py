@@ -1,3 +1,5 @@
+# Initial ResNet test
+
 import torch
 import torchvision.models as models
 

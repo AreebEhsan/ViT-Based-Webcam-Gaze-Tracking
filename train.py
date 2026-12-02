@@ -25,7 +25,7 @@ MEAN = np.array([0.485, 0.456, 0.406], dtype=np.float32)
 STD = np.array([0.229, 0.224, 0.225], dtype=np.float32)
 
 
-# ---------------------------------------------------------------- data
+# data
 
 def read_labels(csv_path: Path):
     with open(csv_path, newline="") as f:
@@ -44,7 +44,7 @@ class GazeDataset(Dataset):
 
     def __getitem__(self, i):
         sid, path, pitch, yaw = self.rows[i]
-        img = cv2.imread(str(self.root / path))                  # BGR uint8, 224x224
+        img = cv2.imread(str(self.root / path)) # BGR uint8, 224x224
         img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB).astype(np.float32) / 255.0
 
         if self.train:
@@ -63,14 +63,12 @@ class GazeDataset(Dataset):
         return x, y, sid
 
 
-# ---------------------------------------------------------------- metric
+# metric
 
 def pitchyaw_to_vector(py: torch.Tensor) -> torch.Tensor:
     """(N, 2) pitch/yaw in radians -> (N, 3) unit gaze vectors (inverse of preprocess.py)."""
     p, y = py[:, 0], py[:, 1]
-    return torch.stack([-torch.cos(p) * torch.sin(y),
-                        -torch.sin(p),
-                        -torch.cos(p) * torch.cos(y)], dim=1)
+    return torch.stack([-torch.cos(p) * torch.sin(y),-torch.sin(p),-torch.cos(p) * torch.cos(y)], dim=1)
 
 
 def angular_error_deg(pred: torch.Tensor, true: torch.Tensor) -> torch.Tensor:
@@ -78,7 +76,7 @@ def angular_error_deg(pred: torch.Tensor, true: torch.Tensor) -> torch.Tensor:
     return torch.rad2deg(torch.acos(cos.clamp(-1.0, 1.0)))
 
 
-# ---------------------------------------------------------------- train / eval
+# training and evalution
 
 @torch.no_grad()
 def evaluate(model, loader, device, amp_dtype):
@@ -123,7 +121,7 @@ def main():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     amp_dtype = torch.bfloat16 if device.type == "cuda" else None   # RTX 30xx supports bf16
 
-    # ---- split by participant (never mix one person's images across train and test)
+    # splitting by participant (never mix one person's images across train and test)
     root = Path(args.data)
     rows = read_labels(root / "labels.csv")
     test_set = set(args.test)
@@ -142,13 +140,13 @@ def main():
     test_loader = DataLoader(GazeDataset(root, test_rows, train=False), batch_size=args.bs * 2,
                              shuffle=False, **loader_kw)
 
-    # ---- model: pretrained backbone, classification head replaced by a 2-output regression head
+    # model: pretrained backbone, classification head replaced by a 2-output regression head
     model = timm.create_model(BACKBONES[args.backbone], pretrained=not args.no_pretrained, num_classes=2)
     model.to(device)
     n_params = sum(p.numel() for p in model.parameters()) / 1e6
     print(f"model: {BACKBONES[args.backbone]} ({n_params:.1f}M params) on {device}")
 
-    # ---- optimizer: AdamW, linear warmup then cosine decay, stepped every batch
+    # optimizer: AdamW, linear warmup then cosine decay, stepped every batch
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.wd)
     total_steps = args.epochs * len(train_loader)
     warmup_steps = max(1, int(args.warmup * len(train_loader)))
@@ -191,8 +189,7 @@ def main():
               f"test error {result['mean_over_subjects']:.2f} deg | "
               f"{seen / train_time:.0f} img/s, {train_time / 60:.1f} min")
 
-    # Report the LAST epoch, not the best one: picking the best epoch by test error
-    # would be tuning on the test set.
+    # Reporting last epoch, not the best one: picking the best epoch by test error
     final = history[-1]
     print("per-subject test error (deg):",
           ", ".join(f"{s} {e:.2f}" for s, e in final["per_subject"].items()))
