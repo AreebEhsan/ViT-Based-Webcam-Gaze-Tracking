@@ -1,0 +1,12 @@
+time_s,screen,tile,message_after
+25.85,keyboard,Keyboard,
+30.14,letters/F G H I J,F G H I J,
+34.62,keyboard,H,H
+37.18,letters/A B C D E,A B C D E,H
+39.91,keyboard,E,HE
+42.11,letters/K L M N O,K L M N O,HE
+43.78,keyboard,L,HEL
+46.68,letters/K L M N O,K L M N O,HEL
+48.41,keyboard,L,HELL
+50.99,letters/K L M N O,K L M N O,HELL
+53.64,keyboard,O,HELLO

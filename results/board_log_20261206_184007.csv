@@ -1,0 +1,71 @@
+time_s,screen,tile,message_after
+38.46,home,Call for help,
+50.51,keyboard,Keyboard,
+56.63,keyboard_more,More,
+60.69,home,Home,
+70.54,phrase_groups,Phrases,
+73.74,phrases/Daily essentials,Daily essentials,
+76.05,phrases/Daily essentials,I need the bathroom,
+83.95,phrases/Daily essentials,I feel unwell,
+93.10,phrases/Daily essentials,I feel unwell,
+99.56,phrases/Daily essentials,I am hungry,
+102.70,phrases/Daily essentials,I need my medicine,
+110.95,phrases/Daily essentials,I need a shower,
+118.16,phrase_groups,Back,
+122.43,home,Back,
+127.63,history,History,
+131.51,home,Back,
+133.15,home,Recalibrate,
+185.36,home,Clear message,
+194.74,home,Pause,
+205.85,home,Resume,
+212.88,history,History,
+217.47,history,I feel unwell,
+221.11,history,I need a shower,
+229.21,home,Back,
+240.13,keyboard,Keyboard,
+250.51,letters/F G H I J,F G H I J,
+253.67,keyboard,Back,
+262.57,letters/A B C D E,A B C D E,
+269.67,keyboard,E,E
+273.80,keyboard,Delete,
+279.43,letters/F G H I J,F G H I J,
+282.72,keyboard,Back,
+284.36,letters/U V W X Y,U V W X Y,
+286.23,keyboard,U,U
+292.72,letters/P Q R S T,P Q R S T,U
+295.56,keyboard,S,US
+297.46,letters/F G H I J,F G H I J,US
+299.43,keyboard,I,USI
+303.46,letters/K L M N O,K L M N O,USI
+305.73,keyboard,N,USIN
+307.97,letters/F G H I J,F G H I J,USIN
+311.94,keyboard,G,USING
+314.48,keyboard,Space,USING 
+316.56,letters/F G H I J,F G H I J,USING 
+320.12,keyboard,G,USING G
+322.76,letters/A B C D E,A B C D E,USING G
+325.76,keyboard,A,USING GA
+336.83,"letters/Z . ? ! ,","Z . ? ! ,",USING GA
+339.39,keyboard,Z,USING GAZ
+341.56,letters/A B C D E,A B C D E,USING GAZ
+344.60,keyboard,E,USING GAZE
+346.93,keyboard,Space,USING GAZE 
+348.77,letters/P Q R S T,P Q R S T,USING GAZE 
+350.84,keyboard,T,USING GAZE T
+352.94,letters/K L M N O,K L M N O,USING GAZE T
+356.22,keyboard,O,USING GAZE TO
+358.83,keyboard,Space,USING GAZE TO 
+364.33,letters/U V W X Y,U V W X Y,USING GAZE TO 
+366.66,keyboard,W,USING GAZE TO W
+374.42,letters/P Q R S T,P Q R S T,USING GAZE TO W
+377.50,keyboard,R,USING GAZE TO WR
+381.04,letters/F G H I J,F G H I J,USING GAZE TO WR
+383.09,keyboard,I,USING GAZE TO WRI
+388.24,letters/P Q R S T,P Q R S T,USING GAZE TO WRI
+390.36,keyboard,T,USING GAZE TO WRIT
+392.66,letters/A B C D E,A B C D E,USING GAZE TO WRIT
+395.27,keyboard,E,USING GAZE TO WRITE
+401.50,keyboard_more,More,USING GAZE TO WRITE
+403.54,keyboard_more,Speak,USING GAZE TO WRITE
+412.03,home,Home,USING GAZE TO WRITE

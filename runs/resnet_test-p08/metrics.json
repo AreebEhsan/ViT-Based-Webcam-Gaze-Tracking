@@ -1,0 +1,111 @@
+{
+  "args": {
+    "backbone": "resnet",
+    "test": [
+      "p08"
+    ],
+    "data": "data/normalized",
+    "out": "runs",
+    "epochs": 10,
+    "bs": 64,
+    "lr": 0.0001,
+    "wd": 0.05,
+    "warmup": 0.5,
+    "workers": 2,
+    "subset": null,
+    "no_pretrained": false,
+    "seed": 0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_l1": 0.12304026695019608,
+      "mean_over_subjects": 10.636684206286448,
+      "mean_over_images": 10.636684206286448,
+      "per_subject": {
+        "p08": 10.636684206286448
+      }
+    },
+    {
+      "epoch": 2,
+      "train_l1": 0.07031350392814076,
+      "mean_over_subjects": 8.708150575500902,
+      "mean_over_images": 8.708150575500902,
+      "per_subject": {
+        "p08": 8.708150575500902
+      }
+    },
+    {
+      "epoch": 3,
+      "train_l1": 0.04874174888117598,
+      "mean_over_subjects": 7.387830858088203,
+      "mean_over_images": 7.387830858088203,
+      "per_subject": {
+        "p08": 7.387830858088203
+      }
+    },
+    {
+      "epoch": 4,
+      "train_l1": 0.040533708128223725,
+      "mean_over_subjects": 5.575045575023258,
+      "mean_over_images": 5.575045575023258,
+      "per_subject": {
+        "p08": 5.575045575023258
+      }
+    },
+    {
+      "epoch": 5,
+      "train_l1": 0.03613608787092594,
+      "mean_over_subjects": 6.101763276113342,
+      "mean_over_images": 6.101763276113342,
+      "per_subject": {
+        "p08": 6.101763276113342
+      }
+    },
+    {
+      "epoch": 6,
+      "train_l1": 0.03344683039489142,
+      "mean_over_subjects": 5.751987288544782,
+      "mean_over_images": 5.751987288544782,
+      "per_subject": {
+        "p08": 5.751987288544782
+      }
+    },
+    {
+      "epoch": 7,
+      "train_l1": 0.031519806039852834,
+      "mean_over_subjects": 6.020986593559648,
+      "mean_over_images": 6.020986593559648,
+      "per_subject": {
+        "p08": 6.020986593559648
+      }
+    },
+    {
+      "epoch": 8,
+      "train_l1": 0.03051521513918671,
+      "mean_over_subjects": 5.937319030349096,
+      "mean_over_images": 5.937319030349096,
+      "per_subject": {
+        "p08": 5.937319030349096
+      }
+    },
+    {
+      "epoch": 9,
+      "train_l1": 0.0296941924669327,
+      "mean_over_subjects": 5.943706273413282,
+      "mean_over_images": 5.943706273413282,
+      "per_subject": {
+        "p08": 5.943706273413282
+      }
+    },
+    {
+      "epoch": 10,
+      "train_l1": 0.029594568398977637,
+      "mean_over_subjects": 5.793273945716333,
+      "mean_over_images": 5.793273945716333,
+      "per_subject": {
+        "p08": 5.793273945716333
+      }
+    }
+  ]
+}

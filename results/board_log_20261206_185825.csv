@@ -1,0 +1,27 @@
+time_s,screen,tile,message_after
+32.42,keyboard,Keyboard,
+35.33,letters/F G H I J,F G H I J,
+38.81,keyboard,I,I
+41.39,keyboard,Space,I 
+44.51,letters/K L M N O,K L M N O,I 
+49.82,keyboard,N,I N
+56.33,letters/A B C D E,A B C D E,I N
+60.73,keyboard,E,I NE
+65.09,letters/A B C D E,A B C D E,I NE
+66.95,keyboard,E,I NEE
+69.42,letters/A B C D E,A B C D E,I NEE
+75.73,keyboard,D,I NEED
+80.11,keyboard,Space,I NEED 
+84.51,letters/U V W X Y,U V W X Y,I NEED 
+88.41,keyboard,W,I NEED W
+93.76,letters/A B C D E,A B C D E,I NEED W
+96.00,keyboard,A,I NEED WA
+101.94,letters/P Q R S T,P Q R S T,I NEED WA
+103.91,keyboard,T,I NEED WAT
+106.45,letters/A B C D E,A B C D E,I NEED WAT
+109.15,keyboard,E,I NEED WATE
+112.19,letters/P Q R S T,P Q R S T,I NEED WATE
+114.52,keyboard,R,I NEED WATER
+117.87,letters/A B C D E,A B C D E,
+122.44,keyboard,Back,
+124.95,letters/A B C D E,A B C D E,

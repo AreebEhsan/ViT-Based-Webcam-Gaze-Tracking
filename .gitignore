@@ -3,14 +3,15 @@ __pycache__/
 *.pyc
 .venv/
 
-# Data and outputs
+# Data and outputs (model weights are too large for git; metrics.json files are kept)
 data/
 checkpoints/
-runs/
 *.pth
 *.pt
 
 # Editor / OS
 .vscode/
 .DS_Store
-Thumbs.dbruns/
+Thumbs.db
+desktop.ini
+visualizations.py

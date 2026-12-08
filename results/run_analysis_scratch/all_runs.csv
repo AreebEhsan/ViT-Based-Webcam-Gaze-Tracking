@@ -1,0 +1,4 @@
+run,backbone,test_people,epochs,lr,standard_recipe,last_error,best_error,best_epoch,last3_mean,last3_std,final_train_l1
+deit_test-p00-p01-p02-p03-p04,deit,p00 p01 p02 p03 p04,10,0.0001,False,9.0480,9.0192,9,9.1696,0.1927,0.08095
+deit_test-p05-p06-p07-p08-p09,deit,p05 p06 p07 p08 p09,10,0.0001,False,8.0324,7.9337,9,8.1126,0.1876,0.05271
+deit_test-p10-p11-p12-p13-p14,deit,p10 p11 p12 p13 p14,10,0.0001,False,7.2622,7.0547,9,7.2271,0.1288,0.04925

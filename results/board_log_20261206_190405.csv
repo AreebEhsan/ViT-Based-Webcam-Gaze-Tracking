@@ -1,0 +1,10 @@
+time_s,screen,tile,message_after
+30.78,keyboard,Keyboard,
+38.70,letters/F G H I J,F G H I J,
+41.82,keyboard,H,H
+44.06,letters/A B C D E,A B C D E,H
+46.23,keyboard,E,HE
+56.31,letters/K L M N O,K L M N O,HE
+64.00,keyboard,L,HEL
+75.69,keyboard_more,More,HEL
+79.42,home,Home,HEL

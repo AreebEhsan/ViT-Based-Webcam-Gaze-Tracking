@@ -1,0 +1,27 @@
+{
+  "Questions": [
+    "I have a question",
+    "What?",
+    "When?",
+    "How?",
+    "Where?",
+    "Who?"
+  ],
+  "Daily essentials": [
+    "I am hungry",
+    "I need water",
+    "I need my medicine",
+    "I need a shower",
+    "I feel unwell",
+    "I need the bathroom"
+  ],
+  "Responses": [
+    "Yes",
+    "No",
+    "Maybe",
+    "Thank you",
+    "Please wait",
+    "I don't know"
+  ],
+  "My phrases": []
+}

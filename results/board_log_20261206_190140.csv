@@ -1,0 +1,19 @@
+time_s,screen,tile,message_after
+32.26,keyboard,Keyboard,
+36.99,letters/P Q R S T,P Q R S T,
+41.25,keyboard,T,T
+44.81,letters/F G H I J,F G H I J,T
+49.43,keyboard,H,TH
+52.36,letters/A B C D E,A B C D E,TH
+54.45,keyboard,A,THA
+57.10,letters/K L M N O,K L M N O,THA
+59.92,keyboard,N,THAN
+63.96,letters/K L M N O,K L M N O,THAN
+69.35,keyboard,K,THANK
+73.03,keyboard,Space,THANK 
+76.43,letters/U V W X Y,U V W X Y,THANK 
+81.73,keyboard,Y,THANK Y
+84.93,letters/K L M N O,K L M N O,THANK Y
+87.01,keyboard,O,THANK YO
+89.91,letters/U V W X Y,U V W X Y,THANK YO
+92.66,keyboard,U,THANK YOU

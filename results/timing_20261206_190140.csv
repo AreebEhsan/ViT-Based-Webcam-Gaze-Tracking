@@ -1,0 +1,6 @@
+stage,mean_ms,median_ms,frames
+capture,10.44,8.14,2747
+landmarks,7.84,7.51,2747
+pose_and_normalize,0.91,0.86,2747
+model,6.39,5.99,2747
+total,25.58,22.64,2747
