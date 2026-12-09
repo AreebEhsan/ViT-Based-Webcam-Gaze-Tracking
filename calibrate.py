@@ -17,11 +17,8 @@ from preprocess import normalization_rotation
 from train import BACKBONES
 
 """
-Calibrating the gaze tracker to my screen and testing it.
-The gaze ray from the model is intersected with the camera plane (the laptop screen is roughly
-in the same plane as the webcam), then a 9-point calibration fits a mapping from that point to
-screen pixels. After calibration, a 3x3 grid test measures how often the tracker picks the
-right screen region (E2), and the time of each pipeline stage is saved (E3).
+Calibrating the gaze tracker to my screen and testing it. The gaze ray from the model is intersected with the camera plane and then a 9-point calibration fits a mapping from that point to
+screen pixels. After calibration, a 3 x 3 grid test measures how often the tracker picks the right screen region (E2), and the time of each pipeline stage is saved (E3).
 
 """
 
