@@ -12,9 +12,9 @@ from preprocess import SIZE, normalization_rotation
 from train import BACKBONES, MEAN, STD
 
 """
-Running the trained gaze model on the live webcam. live.py gives the 6 face points, head pose
+Running the trained gaze model on the live webcam: live.py gives the 6 face points along with head pose
 and the normalized face crop; this file feeds that crop to the model and draws the predicted
-gaze as an arrow on the crop and on the webcam frame.
+gaze as an arrow on the crop and on the webcam frame
 
 """
 
