@@ -1,6 +1,6 @@
-# Summarizes every training run in runs/ (metrics.json files written by train.py).
-# Prints the tables and statistics for the report and saves CSVs + figures.
-# Usage: python analyze_runs.py            (reads runs/, writes results/run_analysis/)
+# summarizing every training run in runs/ (metrics.json files written by train.py).
+# printing the tables and statistics for the report and saves CSVs + figures.
+# results/run_analysis/)
 import argparse
 import csv
 import json
@@ -9,9 +9,10 @@ from pathlib import Path
 
 import numpy as np
 
-DEIT_COLOR = "#3B6FB6"     # same blue as the draw.io figures
-RESNET_COLOR = "#D9682A"   # same orange as the draw.io figures
-STANDARD_RECIPE = {"epochs": 10, "lr": 0.0001, "subset": None, "no_pretrained": False}   # the recipe in the report
+# color palette consistency
+DEIT_COLOR = "#3B6FB6"     
+RESNET_COLOR = "#D9682A"   
+STANDARD_RECIPE = {"epochs": 10, "lr": 0.0001, "subset": None, "no_pretrained": False}   # chosen hyperparameters
 
 
 # 1. Loading the runs
