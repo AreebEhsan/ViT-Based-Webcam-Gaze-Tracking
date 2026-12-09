@@ -148,8 +148,6 @@ def normalize_face(frame, head_rotation, face_center, camera_matrix):
     return face_crop
 
 
-# ---------------- Drawing helpers ----------------
-
 def draw_six_points(frame, points):
     for number, (x, y) in enumerate(points):
         cv2.circle(frame, (int(x), int(y)), 4, (0, 255, 0), -1)
